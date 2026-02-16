@@ -5,7 +5,7 @@ function App() {
 
   // Fetch events from backend
   useEffect(() => {
-    fetch("http://localhost:5000/api/events")
+    fetch("https://bellcorp-event-manager.onrender.com")
       .then(res => res.json())
       .then(data => setEvents(data))
       .catch(err => console.log(err));
